@@ -1,0 +1,61 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Authentication / token files
+auth*.json
+credentials*.json
+*token*.json
+
+# Dependencies
+node_modules/
+.pnpm-store/
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build outputs / caches
+dist/
+build/
+out/
+.cache/
+.tmp/
+tmp/
+temp/
+coverage/
+
+# Archives / large packages
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
